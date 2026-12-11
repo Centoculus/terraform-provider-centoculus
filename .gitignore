@@ -1,0 +1,6 @@
+/dist/
+/terraform-provider-centoculus
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
