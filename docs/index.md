@@ -36,4 +36,4 @@ provider "centoculus" {}
 ### Optional
 
 - `base_url` (String) API address including `/api/v1`, for white-label and own domains. Defaults to `CENTOCULUS_BASE_URL` or `https://app.centoculus.com/api/v1`.
-- `token` (String, Sensitive) API token (Settings → API tokens) with the scopes for the resources used, e.g. `monitors:write`, `status-pages:write`, `notifications:write`. Defaults to the `CENTOCULUS_TOKEN` environment variable.
+- `token` (String, Sensitive) API token (My account → API tokens) with the scopes for the resources used, e.g. `monitors:write`, `status-pages:write`, `notifications:write`. Defaults to the `CENTOCULUS_TOKEN` environment variable.

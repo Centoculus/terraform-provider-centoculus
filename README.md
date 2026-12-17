@@ -52,7 +52,7 @@ All resources can be imported (`terraform import`); see `docs/` for every attrib
 
 ## Authentication
 
-Create an API token in the app under **Settings → API tokens** with the scopes the resources
+Create an API token in the app under **My account → API tokens** with the scopes the resources
 need (`monitors:write`, `status-pages:write`, `notifications:write`; `monitors:read` for the data
 sources). Pass it as `token` or the environment variable `CENTOCULUS_TOKEN`. White-label and own
 domains set `base_url` (or `CENTOCULUS_BASE_URL`), e.g. `https://monitor.example.com/api/v1`.
