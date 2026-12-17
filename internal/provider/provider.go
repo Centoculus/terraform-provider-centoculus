@@ -42,7 +42,7 @@ func (p *centoculusProvider) Schema(_ context.Context, _ provider.SchemaRequest,
 		MarkdownDescription: "Manage [Centoculus](https://centoculus.com) monitors, status pages, notification channels and maintenance notices as code.",
 		Attributes: map[string]schema.Attribute{
 			"token": schema.StringAttribute{
-				MarkdownDescription: "API token (Settings → API tokens) with the scopes for the resources used, e.g. `monitors:write`, `status-pages:write`, `notifications:write`. Defaults to the `CENTOCULUS_TOKEN` environment variable.",
+				MarkdownDescription: "API token (My account → API tokens) with the scopes for the resources used, e.g. `monitors:write`, `status-pages:write`, `notifications:write`. Defaults to the `CENTOCULUS_TOKEN` environment variable.",
 				Optional:            true,
 				Sensitive:           true,
 			},
